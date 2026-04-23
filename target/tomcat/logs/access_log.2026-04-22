@@ -1,0 +1,7 @@
+0:0:0:0:0:0:0:1 - - [22/Apr/2026:10:19:06 +0530] "HEAD /ipl_auction/index.jsp HTTP/1.1" 200 - http-bio-8085-exec-1 1046
+0:0:0:0:0:0:0:1 - - [22/Apr/2026:10:19:06 +0530] "GET /ipl_auction/index.jsp HTTP/1.1" 200 2484 http-bio-8085-exec-2 6
+0:0:0:0:0:0:0:1 - - [22/Apr/2026:10:27:16 +0530] "HEAD /ipl_auction/index.jsp HTTP/1.1" 200 - http-bio-8085-exec-1 283
+0:0:0:0:0:0:0:1 - - [22/Apr/2026:10:27:16 +0530] "GET /ipl_auction/index.jsp HTTP/1.1" 200 2484 http-bio-8085-exec-2 5
+0:0:0:0:0:0:0:1 - - [22/Apr/2026:10:27:28 +0530] "GET /ipl_auction/index.jsp HTTP/1.1" 200 2484 http-bio-8085-exec-4 10
+0:0:0:0:0:0:0:1 - - [22/Apr/2026:10:27:28 +0530] "GET /favicon.ico HTTP/1.1" 404 - http-bio-8085-exec-6 0
+0:0:0:0:0:0:0:1 - - [22/Apr/2026:10:27:45 +0530] "POST /ipl_auction/insert.jsp HTTP/1.1" 200 131 http-bio-8085-exec-7 1341
